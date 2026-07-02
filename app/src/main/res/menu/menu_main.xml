@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/action_add"
+        android:title="Add Task" />
+
+    <item
+        android:id="@+id/action_clear"
+        android:title="Clear All" />
+
+    <item
+        android:id="@+id/action_about"
+        android:title="About" />
+
+</menu>
